@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SunPeak Solar — Clean Energy Made Simple</title>
+  <meta name="description" content="SunPeak Solar designs and installs reliable residential and commercial solar panel systems with battery backup." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll progress indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="SunPeak Solar Home">
+        <svg class="brand-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="8" fill="#F59E0B" />
+          <g stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round">
+            <line x1="18" y1="3" x2="18" y2="7" />
+            <line x1="18" y1="29" x2="18" y2="33" />
+            <line x1="3" y1="18" x2="7" y2="18" />
+            <line x1="29" y1="18" x2="33" y2="18" />
+            <line x1="7.4" y1="7.4" x2="10.2" y2="10.2" />
+            <line x1="25.8" y1="25.8" x2="28.6" y2="28.6" />
+            <line x1="28.6" y1="7.4" x2="25.8" y2="10.2" />
+            <line x1="10.2" y1="25.8" x2="7.4" y2="28.6" />
+          </g>
+        </svg>
+        <span>SunPeak<strong>Solar</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#process">How It Works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Free Quote</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge hero-anim">Clean &amp; Reliable Solar Energy</span>
+          <h1 class="hero-anim delay-1">Power your home with the sun.</h1>
+          <p class="hero-subtitle hero-anim delay-2">
+            Cut your electricity bills by up to 70% with high-efficiency rooftop solar panels, smart battery backup, and a 25-year performance warranty.
+          </p>
+          <div class="hero-actions hero-anim delay-3">
+            <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+            <a href="#calculator" class="btn btn-outline">Estimate Savings</a>
+          </div>
+          <div class="hero-highlights hero-anim delay-4">
+            <span>&#10003; Certified installers</span>
+            <span>&#10003; Zero-down financing</span>
+            <span>&#10003; 25-yr warranty</span>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-anim delay-2" aria-hidden="true">
+          <div class="sun-card">
+            <svg viewBox="0 0 420 340" fill="none" class="solar-illustration">
+              <!-- Soft sky backdrop -->
+              <defs>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#FEF3C7" />
+                  <stop offset="100%" stop-color="#E0F2FE" />
+                </linearGradient>
+                <linearGradient id="panelGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#1E3A5F" />
+                  <stop offset="100%" stop-color="#0F2329" />
+                </linearGradient>
+                <linearGradient id="panelShine" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="rgba(255,255,255,0)" />
+                  <stop offset="50%" stop-color="rgba(255,255,255,0.28)" />
+                  <stop offset="100%" stop-color="rgba(255,255,255,0)" />
+                </linearGradient>
+              </defs>
+
+              <rect width="420" height="340" rx="24" fill="url(#skyGrad)" />
+
+              <!-- Animated sun with rotating rays -->
+              <g class="svg-sun" transform="translate(310, 92)">
+                <circle r="54" fill="#FDE68A" opacity="0.45" class="sun-pulse" />
+                <g class="sun-rays" stroke="#F59E0B" stroke-width="4" stroke-linecap="round">
+                  <line x1="0" y1="-52" x2="0" y2="-40" />
+                  <line x1="0" y1="40" x2="0" y2="52" />
+                  <line x1="-52" y1="0" x2="-40" y2="0" />
+                  <line x1="40" y1="0" x2="52" y2="0" />
+                  <line x1="-37" y1="-37" x2="-28" y2="-28" />
+                  <line x1="28" y1="28" x2="37" y2="37" />
+                  <line x1="37" y1="-37" x2="28" y2="-28" />
+                  <line x1="-28" y1="28" x2="-37" y2="37" />
+                </g>
+                <circle r="28" fill="#F59E0B" />
+              </g>
+
+              <!-- Floating cloud -->
+              <g class="svg-cloud" fill="#FFFFFF" opacity="0.88">
+                <ellipse cx="95" cy="94" rx="34" ry="15" />
+                <circle cx="80" cy="84" r="14" />
+                <circle cx="102" cy="80" r="18" />
+                <circle cx="120" cy="88" r="12" />
+              </g>
+
+              <!-- Soft hills -->
+              <path d="M0 265 Q120 220 250 260 T420 245 L420 340 L0 340 Z" fill="#BBF7D0" />
+              <path d="M0 288 Q160 258 310 292 T420 280 L420 340 L0 340 Z" fill="#86EFAC" />
+
+              <!-- Simple modern house -->
+              <rect x="76" y="218" width="214" height="90" rx="6" fill="#FFFFFF" />
+              <rect x="76" y="218" width="214" height="8" fill="#E2E8F0" />
+              <!-- Door & windows -->
+              <rect x="112" y="252" width="32" height="56" rx="4" fill="#0F2329" />
+              <circle cx="137" cy="282" r="2.5" fill="#F59E0B" />
+              <rect x="166" y="246" width="44" height="32" rx="4" fill="#BAE6FD" stroke="#CBD5E1" stroke-width="2" />
+              <rect x="226" y="246" width="44" height="32" rx="4" fill="#BAE6FD" stroke="#CBD5E1" stroke-width="2" />
+
+              <!-- Roof -->
+              <polygon points="54,224 183,144 312,224" fill="#334155" />
+
+              <!-- Solar panel array on roof -->
+              <g>
+                <polygon points="104,210 183,160 262,210" fill="url(#panelGrad)" stroke="#94A3B8" stroke-width="2" />
+                <!-- Panel grid lines -->
+                <line x1="143" y1="185" x2="223" y2="185" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5" />
+                <line x1="124" y1="198" x2="242" y2="198" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5" />
+                <line x1="183" y1="160" x2="183" y2="210" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5" />
+                <line x1="156" y1="177" x2="146" y2="210" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5" />
+                <line x1="210" y1="177" x2="220" y2="210" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5" />
+              </g>
+
+              <!-- Simple power badge -->
+              <g transform="translate(274, 240)">
+                <g class="svg-badge-float">
+                  <rect width="120" height="58" rx="14" fill="#FFFFFF" stroke="#E2E8F0" />
+                  <circle cx="24" cy="29" r="13" fill="#DCFCE7" />
+                  <path d="M26 20 L19 30 H24 L22 38 L29 28 H24 Z" fill="#15803D" />
+                  <text x="45" y="26" font-size="11" fill="#64748B" font-family="system-ui, sans-serif">Output Today</text>
+                  <text x="45" y="42" font-size="15" font-weight="700" fill="#0F2329" font-family="system-ui, sans-serif">34.8 kWh</text>
+                </g>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="stats-strip" aria-label="Company highlights">
+      <div class="container stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="12400" data-suffix="+">0</div>
+          <div class="stat-label">Homes Powered</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="185" data-suffix=" MW">0</div>
+          <div class="stat-label">Capacity Installed</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="98" data-suffix="%">0</div>
+          <div class="stat-label">Customer Satisfaction</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="25" data-suffix=" Yrs">0</div>
+          <div class="stat-label">Panel Warranty</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Our Solutions</span>
+          <h2>Solar systems built for your energy goals</h2>
+          <p>From cozy family homes to commercial rooftops, we design clean energy systems tailored to how you live and work.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card reveal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 10.5 12 3l9 7.5" />
+                <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+                <path d="M9 21v-6h6v6" />
+              </svg>
+            </div>
+            <h3>Residential Solar</h3>
+            <p>Sleek, low-profile rooftop panels designed to maximize output and lower your monthly utility bill from day one.</p>
+            <ul class="card-list">
+              <li>Custom roof layout &amp; shading study</li>
+              <li>Full permit &amp; grid connection handling</li>
+              <li>24/7 smartphone monitoring app</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon icon-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+                <line x1="9" y1="4" x2="9" y2="20" />
+                <line x1="15" y1="4" x2="15" y2="20" />
+              </svg>
+            </div>
+            <h3>Commercial Arrays</h3>
+            <p>High-yield solar installations for offices, warehouses, and retail spaces that lock in predictable energy costs.</p>
+            <ul class="card-list">
+              <li>Flat-roof &amp; carport mounting options</li>
+              <li>Fast ROI &amp; tax incentive guidance</li>
+              <li>Minimal disruption during install</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon icon-green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="6" width="14" height="12" rx="2" />
+                <line x1="20" y1="10" x2="20" y2="14" />
+                <path d="M11 9l-2 3h4l-2 3" />
+              </svg>
+            </div>
+            <h3>Battery &amp; EV Storage</h3>
+            <p>Store daytime sunshine for nighttime use, keep essentials running during outages, and charge your EV with clean power.</p>
+            <ul class="card-list">
+              <li>Seamless automatic outage backup</li>
+              <li>Time-of-use bill optimization</li>
+              <li>Level 2 home EV charger integration</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Savings Calculator -->
+    <section class="section section-tint" id="calculator">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Quick Estimate</span>
+          <h2>Solar savings calculator</h2>
+          <p>Slide to match your average monthly electric bill and see what a typical SunPeak system could save you.</p>
+        </div>
+
+        <div class="calc-card reveal">
+          <div class="calc-inputs">
+            <div class="control-group">
+              <div class="control-label">
+                <label for="billRange">Monthly electricity bill</label>
+                <span class="control-value" id="billDisplay">$180</span>
+              </div>
+              <input type="range" id="billRange" min="50" max="600" step="10" value="180" />
+              <div class="range-marks">
+                <span>$50</span>
+                <span>$325</span>
+                <span>$600</span>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">Roof sunlight exposure</span>
+              <div class="segmented" role="radiogroup" aria-label="Roof sunlight exposure">
+                <button type="button" class="seg-btn" data-sun="0.58" aria-pressed="false">Partial</button>
+                <button type="button" class="seg-btn active" data-sun="0.72" aria-pressed="true">Good</button>
+                <button type="button" class="seg-btn" data-sun="0.82" aria-pressed="false">Full Sun</button>
+              </div>
+            </div>
+
+            <p class="calc-note">
+              * Estimates are illustrative averages based on typical residential rates ($0.16/kWh) and do not replace an on-site assessment.
+            </p>
+          </div>
+
+          <div class="calc-results">
+            <div class="result-primary">
+              <span>Estimated Monthly Savings</span>
+              <strong id="monthlySavings">$130</strong>
+            </div>
+            <div class="result-grid">
+              <div class="result-box">
+                <span>Annual Savings</span>
+                <strong id="annualSavings">$1,555</strong>
+              </div>
+              <div class="result-box">
+                <span>Recommended Size</span>
+                <strong id="systemSize">6.8 kW</strong>
+              </div>
+              <div class="result-box">
+                <span>25-Yr Savings</span>
+                <strong id="lifetimeSavings">$38,880</strong>
+              </div>
+              <div class="result-box">
+                <span>CO₂ Offset / Yr</span>
+                <strong id="co2Offset">5.6 tons</strong>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-full">Lock In Your Custom Quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Simple Process</span>
+          <h2>Going solar in 4 easy steps</h2>
+          <p>We handle the engineering, paperwork, and installation so switching to solar feels effortless.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step reveal">
+            <div class="step-num">01</div>
+            <h3>Free Consultation</h3>
+            <p>Share your recent electricity bill and energy goals. Our team prepares a no-obligation savings preview.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">02</div>
+            <h3>Custom Roof Design</h3>
+            <p>Engineers model your exact roof angle and sunlight hours, then submit permits and utility approvals.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">03</div>
+            <h3>Fast Installation</h3>
+            <p>Certified technicians typically install and inspect your system in just 1–2 days with a spotless cleanup.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num">04</div>
+            <h3>Flip the Switch</h3>
+            <p>Start generating clean electricity immediately and track live production from your phone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-tint" id="faq">
+      <div class="container narrow">
+        <div class="section-header reveal">
+          <span class="eyebrow">Questions</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Do solar panels still work on cloudy days?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Modern solar panels generate electricity from daylight even under overcast skies, though at reduced output. Pairing with net metering or a battery keeps your home powered smoothly year-round.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>How long does installation usually take?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Physical installation on most homes takes just 1 to 2 days. Including design, local permits, and utility inspection, most projects are fully switched on within 4 to 6 weeks.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>What maintenance do solar panels require?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Solar panels have no moving parts and require very little upkeep. Rain naturally clears most dust, and our monitoring app alerts you immediately if anything ever needs attention.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>What happens if the power grid goes down?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Grid-tied solar systems shut off automatically during outages for utility crew safety. If you include a home battery backup, your home switches seamlessly to stored solar energy in milliseconds.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Quote Section -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow">Get Started</span>
+          <h2>Request your free solar quote</h2>
+          <p>Fill out the short form and a SunPeak energy advisor will prepare a personalized rooftop design and savings report within 24 hours.</p>
+
+          <div class="contact-details">
+            <div>
+              <strong>Phone</strong>
+              <span>(555) 234-8910</span>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <span>hello@sunpeaksolar.example</span>
+            </div>
+            <div>
+              <strong>Office</strong>
+              <span>420 Greenway Ave, Austin, TX</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="quote-form reveal" id="quoteForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Jordan Lee" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jordan@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" />
+            </div>
+            <div class="form-group">
+              <label for="propertyType">Property Type</label>
+              <select id="propertyType" name="propertyType">
+                <option value="Residential">Residential Home</option>
+                <option value="Commercial">Commercial Building</option>
+                <option value="Battery">Battery Upgrade Only</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Notes or Questions</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us about your roof, average bill, or EV charging plans..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Quote Request</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span>SunPeak<strong>Solar</strong></span>
+        <p>Clean, affordable solar energy for homes and businesses.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#process">How It Works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year">2026</span> SunPeak Solar. Static demo site.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
